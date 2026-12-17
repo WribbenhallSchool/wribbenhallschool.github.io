@@ -12,7 +12,7 @@ import { useState } from "react";
 const Vacancies = () => {
   const [targetModalOpen, setTargetModalOpen] = useState(false);
 
-  const vacanicesFolderId = "1tMem99XYFISA-fTdcg4zKwUX0Nji1aWk";
+  const vacanicesFolderId = "1pNklzWK6l9BUkdkfu_bieVIO9ZP8pwcg";
 
   return (
     <main>
@@ -25,28 +25,48 @@ const Vacancies = () => {
             <Card sx={{ minWidth: 275 }}>
               <CardContent>
                 <Typography variant="h5" component="div" gutterBottom>
-                  LSA
+                  Personal Assistant to the Head Teacher
                 </Typography>
 
-                <Typography variant="p" gutterBottom>
-                  Work with the Assistant Head Teacher and Head Teacher to raise
-                  the learning and attainment of pupils Promote pupils’
-                  independence, self-esteem and social inclusion Give support to
-                  pupils, individually or in groups, so they can access the
-                  curriculum, take part in learning, and experience a sense of
-                  achievement
+                <Typography variant="body1" sx={{ mb: 2 }}>
+                  We are looking for an organised, discreet and reliable
+                  Personal Assistant to support the Head Teacher for around 10
+                  hours a week, term time only. You will manage correspondence
+                  and email, keep learner and personnel files in order, take
+                  minutes, make bookings and help with day-to-day paperwork. The
+                  post is fixed term from February 2027 to 9 July 2027, with the
+                  possibility of extension by mutual agreement. It will suit
+                  someone who is careful with confidential information and
+                  enjoys working closely with one person in a small team.
                 </Typography>
-                <br />
-                <br />
-                <Typography variant="p" gutterBottom>
-                  To apply, please see the documents below which should be
-                  returned to Ellis Wells by the closing date in the advert.
+
+                <Typography variant="body1" sx={{ mb: 2 }}>
+                  To apply, please send us a completed application form and a
+                  hand written covering letter explaining why you are interested
+                  in the post and how you meet the person specification. Please
+                  email these to ewells@wribbenhallschool.co.uk by Friday 9th
+                  January. We are unable to accept CVs on their own, so
+                  applications without a completed form will not be considered.
+                  We also invite you to complete our equality and diversity
+                  monitoring form and return it separately; it is optional and
+                  is not used to assess your application. For an informal
+                  conversation about the role, to arrange a visit prior to your
+                  application, or any other questions, please contact the school
+                  on 01299 405383 (the answerphone will be monitored over the
+                  holiday).
                 </Typography>
-                <br />
-                <br />
-                <Typography sx={{ mb: 1.5 }} color="text.secondary">
-                  If you have any questions please contact the school on 01299
-                  405383 or enquiries@wribbenhallschool.co.uk
+
+                <Typography variant="h6" component="h2" gutterBottom>
+                  Reasonable adjustments
+                </Typography>
+
+                <Typography variant="body1" sx={{ mb: 1.5 }}>
+                  We welcome applications from everyone. If you need any
+                  adjustments or support to complete your application or to
+                  attend an interview or assessment, please tell us and we will
+                  do our best to help. You can contact us at the email address
+                  above or on 01299 405383, and anything you share will be
+                  treated in confidence.
                 </Typography>
               </CardContent>
               <Card sx={{ minWidth: 275, maxHeight: 275 }}>
